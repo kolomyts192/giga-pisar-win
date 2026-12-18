@@ -15,6 +15,8 @@ public sealed class Settings
 
     /// <summary>Virtual-key code of the push-to-talk key. Default: right Ctrl.</summary>
     public int HotkeyVk { get; set; } = 0xA3;
+    /// <summary>Where dictation takes sound from: the default microphone or what the default playback device plays.</summary>
+    public CaptureSource AudioSource { get; set; } = CaptureSource.Microphone;
     /// <summary>Optional folder for downloaded models (speech model and Brain); null keeps them in the data folder.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string? ModelsDir { get; set; }
